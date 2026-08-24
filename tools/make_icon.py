@@ -10,10 +10,10 @@ from PIL import Image, ImageDraw, ImageFont
 import os, math
 
 # ── palette ──────────────────────────────────────────────────────────────────
-BG      = (30,  60, 110)   # deep navy-blue
-THICK   = (255, 255, 255)  # box-border lines
-THIN    = (140, 175, 220)  # inner cell lines
-DIGIT   = (255, 255, 255)  # digit colour
+BG      = (255, 255, 255)  # white, matches wordle_guesser/timecard_utility/tongue_tipper
+THICK   = (30,  60, 110)   # deep navy-blue — box-border lines
+THIN    = (95, 130, 180)   # medium blue — inner cell lines
+DIGIT   = (30,  60, 110)   # deep navy-blue — digit colour
 
 # digits to show: (box_row 0-2, box_col 0-2, cell_row 0-2, cell_col 0-2, digit)
 DIGITS = [
